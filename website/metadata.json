@@ -1,0 +1,8 @@
+{
+  "name": "JARSARI / جرسریع",
+  "description": "A bilingual (English & Farsi) digital marketplace for buying, selling, and renting cranes.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
